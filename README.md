@@ -36,7 +36,7 @@ java -cp out LabTests
 
 ### Main Output
 
-![Main Output](docs/screenshots/main.png)
+![Main Output](docs/screenshots/Main.png)
 
 ### Test Results
 
